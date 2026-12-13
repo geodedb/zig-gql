@@ -10,7 +10,7 @@ default:
     # linux tag a hosted Windows shell runner matching `company` can pick
     # them up and fail on PowerShell (observed on pipeline #2657008316).
     - linux
-    - x86
+    - amd64
 
 include:
   - component: gitlab.devnw.com/platform/ci-catalog/mr-policy@v1.64.2
